@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>horizon_msgs</name>
+  <version>0.0.1</version>
+  <description>Message definitions for Horizon</description>
+
+  <maintainer email="francesco.ruscelli@iit.it">Your Name</maintainer>
+  <license>BSD</license>
+
+  <!-- Dependencies for building messages -->
+  <buildtool_depend>catkin</buildtool_depend>
+
+  <build_depend>message_generation</build_depend>
+  <build_depend>std_msgs</build_depend>
+
+  <exec_depend>message_runtime</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+
+  <!-- Optional: Export section -->
+  <export>
+  </export>
+</package>
